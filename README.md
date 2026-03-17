@@ -38,5 +38,5 @@ Modernizing the legendary Pokémon-themed incoming call tweak for rootless iOS 1
 ![Kalpesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kalpeshharsad&show_icons=true&theme=radical)
 
 ### 📫 Connect with me
-* **LinkedIn:** [Your LinkedIn Profile]
-* **Twitter/X:** [@YourHandle]
+* **LinkedIn:** [Hidden]
+* **Twitter/X:** [Hidden]
