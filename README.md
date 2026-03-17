@@ -12,7 +12,7 @@ A high-fidelity iOS remote for Android/Google TV built with **Flutter**.
 * **Key Features:** Glassmorphism UI, Auto-Discovery, Full D-Pad control, and Virtual Keyboard integration.
 * **Innovation:** Implemented secure ADB communication via `pointycastle` for robust device pairing.
 
-#### 🔔 [Reminders App](https://github.com/Kalpeshharsad/RemindersApp)
+#### 🔔 [Reminders App](https://github.com/Kalpeshharsad/Reminders_app)
 A modern task-management engine designed for complex scheduling and routines.
 * **Tech Stack:** Flutter, Provider (State Mgmt), Material 3, Local Notifications.
 * **Key Features:** Sub-daily intervals (e.g., "Every 3 hours"), custom notification sounds, and persistent offline storage.
